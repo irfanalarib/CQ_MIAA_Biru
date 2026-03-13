@@ -15,6 +15,13 @@ namespace PraktikumADO
             InitializeComponent();
         }
 
+        private void koneksi()
+        {
+            conn = new SqlConnection(
+                "Data Source=DESKTOP-SEGECHR\\MUHIRFAN;Initial CatalogDBAkedemikADO;Integrated Security=True"
+             );
+        }
+
         private void button1_Click(object sender, EventArgs e)
         {
 
