@@ -51,7 +51,7 @@ namespace PraktikumADO
                 cmd = new SqlCommand(query, conn);
 
                 int jumlah =(int)cmd.ExecuteScalar();
-                txtHasil = jumlah.ToString();
+                txtHasil.Text = jumlah.ToString();
 
                 conn.Close();
             }
