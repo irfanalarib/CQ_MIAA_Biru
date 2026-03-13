@@ -22,9 +22,22 @@ namespace PraktikumADO
              );
         }
 
+        //praktikum
         private void button1_Click(object sender, EventArgs e)
         {
+            try
+            {
+                koneksi();
+                conn.Open();
+                MessageBox.Show("Koneksi ke database berhasil");
 
+                conn.Close();
+
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show("Koneksi Gagal" + ex.Message);
+            }
         }
 
         private void btnHitungMhs_Click(object sender, EventArgs e)
