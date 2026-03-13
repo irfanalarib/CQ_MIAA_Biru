@@ -46,6 +46,9 @@ namespace PraktikumADO
             {
                 koneksi();
                 conn.Open();
+
+                string query = "SELECT COUNT(*) FROM Mahasiswa";
+                cmd = new SqlCommand(query, conn);
             }
         }
 
