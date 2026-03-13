@@ -53,6 +53,11 @@ namespace PraktikumADO
                 int jumlah =(int)cmd.ExecuteScalar();
                 txtHasil = jumlah.ToString();
 
+                conn.Close();
+            }
+            catch (Exception ex)
+            {
+                MessageBox.Show(ex.Message);
             }
         }
 
