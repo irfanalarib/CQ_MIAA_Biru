@@ -42,7 +42,11 @@ namespace PraktikumADO
 
         private void btnHitungMhs_Click(object sender, EventArgs e)
         {
-
+            try
+            {
+                koneksi();
+                conn.Open();
+            }
         }
 
         private void btnHitungMK_Click(object sender, EventArgs e)
